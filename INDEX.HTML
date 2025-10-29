@@ -1,0 +1,293 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+   
+
+
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pakistan International Watches</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0b0b; /* deep black */
+      --card:#0f0f10;
+      --muted:#9a8f84;
+      --accent:#d4af37; /* gold */
+      --glass: rgba(255,255,255,0.03);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:linear-gradient(180deg,#060606 0%, #0d0d0d 100%);
+      color:#eee;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+    }
+
+    /* Header */
+    .container{max-width:1200px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo-mark{width:58px;height:58px;border-radius:10px;background:linear-gradient(135deg, rgba(212,175,55,0.14), rgba(212,175,55,0.06));display:flex;align-items:center;justify-content:center;border:1px solid rgba(212,175,55,0.12)}
+    .logo-mark span{font-family:Playfair Display, serif;color:var(--accent);font-weight:700;font-size:18px}
+    .brand h1{margin:0;font-family:Playfair Display, serif;font-size:20px;letter-spacing:0.6px}
+    nav ul{display:flex;gap:18px;list-style:none;padding:0;margin:0}
+    nav a{color:var(--muted);text-decoration:none;font-weight:600}
+    nav a:hover{color:var(--accent)}
+    .cta{background:linear-gradient(90deg,var(--accent), #f0c85b);color:#111;padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 460px;gap:36px;align-items:center;padding:60px 0}
+    .hero-left h2{font-family:Playfair Display, serif;font-size:48px;margin:0 0 14px;color:#fff}
+    .hero-left p{color:var(--muted);max-width:640px}
+    .hero-actions{margin-top:22px;display:flex;gap:12px}
+    .btn{padding:12px 18px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);text-decoration:none;font-weight:700}
+    .btn-outline{background:transparent;color:var(--accent);border:1px solid rgba(212,175,55,0.18)}
+    .hero-card{background:var(--card);padding:20px;border-radius:14px;box-shadow:0 6px 30px rgba(0,0,0,0.6);}
+    .hero-card img{width:100%;border-radius:10px;display:block}
+    .specs{display:flex;gap:10px;justify-content:space-between;margin-top:12px;color:var(--muted);font-size:13px}
+
+    /* Products */
+    .section{padding:64px 0}
+    .section h3{font-family:Playfair Display, serif;font-size:28px;margin:0 0 18px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);}
+    .product-img{height:220px;border-radius:10px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:var(--glass)}
+    .product-img img{max-width:100%;max-height:100%;object-fit:contain}
+    .prod-meta{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+    .price{font-weight:800;color:var(--accent)}
+    .tag{background:rgba(255,255,255,0.03);padding:6px 8px;border-radius:8px;font-size:13px;color:var(--muted)}
+
+    /* Testimonials */
+    .testimon{display:flex;gap:12px;align-items:center}
+    .testimonial{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);max-width:720px}
+    .quote{color:var(--muted)}
+    .t-author{margin-top:12px;font-weight:700}
+
+    /* Contact */
+    .contact{display:grid;grid-template-columns:1fr 380px;gap:24px}
+    .input, textarea{width:100%;padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:#eee}
+    .submit{background:var(--accent);color:#111;border:none;padding:12px 16px;border-radius:10px;font-weight:700;cursor:pointer}
+
+    footer{padding:28px 0;color:var(--muted);font-size:14px}
+
+    /* Responsive */
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      .hero-card{order: -1}
+      .contact{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo-mark"><span>PIW</span></div>
+        <div>
+          <h1>Pakistan International Watches</h1>
+          <div style="font-size:12px;color:var(--muted)">Luxury • Curated Collections • Worldwide Shipping</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#collections">SMART WATCHES</a></li>
+          <li><a href="#testimonials">MEN</a></li>
+          <li><a href="#contact">WOMEN</a></li>
+          <li><a href="#contact">BEST SELLER</a></li>
+          <li><a href="#contact">TRACK ORDER</a></li>
+          <li><a class="cta" href="#contact">SIGN UP</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-left">
+        <h2>Timeless luxury. Expertly sourced.</h2>
+        <p>Discover an exclusive selection of Rolex, Patek Philippe, Omega and more — authenticated and ready for private collectors. Handpicked pieces with full service history and international shipping options from Pakistan.</p>
+        <div class="hero-actions">
+          <a href="#collections" class="btn">View Collections</a>
+          <a href="#contact" class="btn btn-outline">BEST SELLER</a>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <img src="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=900&q=80" alt="Luxury watch closeup">
+        <div class="specs">
+          <div><div style="font-size:13px;color:var(--muted)">Signatures:</div><div style="font-weight:700">Rolex • Patek • Omega</div></div>
+          <div style="text-align:right"><div style="font-size:13px;color:var(--muted)">Starting at</div><div style="font-weight:700;color:var(--accent)">$10,000</div></div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- COLLECTIONS -->
+    <section id="collections" class="section">
+      <h3>Featured Collections</h3>
+      <div class="grid">
+        <!-- Rolex -->
+        <article class="card">
+          <div class="product-img">
+            <img src="/629501b9f099c4001956c93a.webp" alt="Rolex collection">
+          </div>
+          <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-weight:700">Rolex Oyster Perpetual</div>
+              <div style="font-size:13px;color:var(--muted)">Stainless steel • 40mm</div>
+            </div>
+            <div style="text-align:right">
+              <div class="price">$10,000</div>
+              <div class="tag">Limited</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Patek Philippe -->
+        <article class="card">
+          <div class="product-img">
+            <img src="/-1x-1.webp" alt="Patek Philippe">
+          </div>
+          <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-weight:700">Patek Philippe Grand Complication</div>
+              <div style="font-size:13px;color:var(--muted)">18k Gold • 41mm</div>
+            </div>
+            <div style="text-align:right">
+              <div class="price">$20,000</div>
+              <div class="tag">Exclusive</div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Omega -->
+        <article class="card">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80" alt="Omega collection">
+          </div>
+          <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-weight:700">Omega Seamaster Classic</div>
+              <div style="font-size:13px;color:var(--muted)">Co‑Axial • 42mm</div>
+            </div>
+            <div style="text-align:right">
+              <div class="price">$12,500</div>
+              <div class="tag">Popular</div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="section">
+      <h3>What collectors say</h3>
+      <div class="testimon">
+        <div class="testimonial" id="testimonial-box">
+          <div class="quote" id="quote">"Fantastic service — the watch arrived as described and the authentication certificate was included. Highly recommended."</div>
+          <div class="t-author" id="author">— Ahmed R., Karachi</div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <button class="btn" onclick="prevTestimonial()">Prev</button>
+          <button class="btn btn-outline" onclick="nextTestimonial()">Next</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h3>Contact & Enquiries</h3>
+      <div class="contact">
+        <form onsubmit="handleContact(event)" style="background:var(--card);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)">
+          <label style="font-size:13px;color:var(--muted)">Full name</label>
+          <input class="input" required placeholder="" id="name">
+
+          <label style="font-size:13px;color:var(--muted);margin-top:12px">Email</label>
+          <input class="input" type="email" required placeholder="" id="email">
+
+          <label style="font-size:13px;color:var(--muted);margin-top:12px">Message</label>
+          <textarea class="input" id="message" rows="5" placeholder=""></textarea>
+
+          <div style="margin-top:12px;display:flex;gap:10px;align-items:center">
+            <button class="submit">Send Enquiry</button>
+            <div style="font-size:13px;color:var(--muted)">Or email us at <a href="mailto:info@pakistaninternationalwatches.com" style="color:var(--accent);text-decoration:none">info@pakistaninternationalwatches.com</a></div>
+          </div>
+        </form>
+
+        <aside style="background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)">
+          <h4 style="margin:0 0 8px">Visit / Ship</h4>
+          <div style="color:var(--muted);font-size:14px">We assist with insured international shipping, customs paperwork, and private viewings by appointment.</div>
+          <div style="margin-top:14px">
+            <strong>Address:</strong>
+            <div style="color:var(--muted);font-size:14px">Main Sharah-e-Faisal Road C-250 Shop Karachi,Pakistan</div>
+          </div>
+          <div style="margin-top:10px"><strong>Phone:</strong> <div style="color:var(--muted);font-size:14px">+92 300 2913648</div></div>
+        </aside>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>© <strong>Pakistan International Watches</strong> — All rights reserved.</div>
+        <div style="color:var(--muted)">Authenticity guaranteed • Worldwide insured shipping</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Simple testimonial rotation (client-side)
+    const testimonials = [
+      {q: '"Fantastic service — the watch arrived as described and the authentication certificate was included. Highly recommended."', a: '— Ahmed R., Karachi'},
+      {q: '"Very professional. Packaging and shipping were top-notch. The Patek exceeded expectations."', a: '— Sara M., Dubai'},
+      {q: '"Great selection and quick responses. Will buy again from Pakistan International Watches."', a: '— Liam T., London'}
+    ];
+    let ti = 0;
+    function renderTestimonial(){
+      document.getElementById('quote').textContent = testimonials[ti].q;
+      document.getElementById('author').textContent = testimonials[ti].a;
+    }
+    function nextTestimonial(){ ti = (ti+1) % testimonials.length; renderTestimonial(); }
+    function prevTestimonial(){ ti = (ti-1 + testimonials.length) % testimonials.length; renderTestimonial(); }
+    // Auto-rotate every 7s
+    setInterval(nextTestimonial,7000);
+
+    // Contact form handler (front-end only)
+    function handleContact(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      if(!name || !email) return alert('Please fill name and email.');
+      // For now, open mail client with prefilled content (no backend in this static file)
+      const subject = encodeURIComponent('Enquiry from ' + name + ' — Pakistan International Watches');
+      const body = encodeURIComponent(message + '\n\nContact email: ' + email);
+      window.location.href = mailto:info@pakistaninternationalwatches.com?subject=${subject}&body=${body};
+    }
+  </script>
+</body>
+</html>
+
+    
+
+
+
+
+
+
+  </body>
+</html>
